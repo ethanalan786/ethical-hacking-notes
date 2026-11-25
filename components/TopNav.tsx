@@ -1,4 +1,8 @@
-export default function TopNav() {
+export default function TopNav({
+  subtitle = "5 Phases & Passive Recon (OSINT)",
+}: {
+  subtitle?: string;
+}) {
   return (
     <header className="sticky top-0 z-30 border-b border-border bg-bg/80 backdrop-blur-md">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 md:px-8">
@@ -11,7 +15,7 @@ export default function TopNav() {
               Ethical Hacking Notes
             </p>
             <p className="text-[11px] text-muted">
-              5 Phases &amp; Passive Recon (OSINT)
+              {subtitle}
             </p>
           </div>
         </div>
