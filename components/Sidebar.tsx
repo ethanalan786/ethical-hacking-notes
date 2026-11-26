@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const links = [
+const defaultLinks = [
   { id: "overview", label: "Overview" },
   { id: "five-phases", label: "The 5 Phases of Hacking" },
   { id: "passive-recon", label: "Passive Recon Defined" },
@@ -14,9 +14,14 @@ const links = [
   { id: "hard-words", label: "Hard Words Dictionary" },
   { id: "scope-notes", label: "Scope: Pentest vs Red Team" },
   { id: "takeaways", label: "Key Takeaways" },
+  { id: "quiz", label: "Quiz" },
 ];
 
-export default function Sidebar() {
+export default function Sidebar({
+  links = defaultLinks,
+}: {
+  links?: { id: string; label: string }[];
+}) {
   const [active, setActive] = useState("overview");
 
   useEffect(() => {

@@ -1,6 +1,7 @@
 import Callout from "@/components/Callout";
 import CodeBlock from "@/components/CodeBlock";
 import PhaseCard from "@/components/PhaseCard";
+import Quiz from "@/components/Quiz";
 import SectionHeading from "@/components/SectionHeading";
 import Sidebar from "@/components/Sidebar";
 import TermCard from "@/components/TermCard";
@@ -8,6 +9,69 @@ import TimelineStep from "@/components/TimelineStep";
 import ToolCard from "@/components/ToolCard";
 import TopNav from "@/components/TopNav";
 import { HeistJourneyScene, PassiveVsActiveScene } from "@/components/scenes";
+
+const quizQuestions = [
+  {
+    q: "In the 5-step hacking story, which step is 'spying from afar using only public clues'?",
+    options: ["Gaining access", "Reconnaissance", "Covering tracks"],
+    answer: 1,
+  },
+  {
+    q: "Which type of recon sends messages straight to the target's computers?",
+    options: ["Passive", "Active", "OSINT"],
+    answer: 1,
+  },
+  {
+    q: "What does 'enumeration' mean?",
+    options: [
+      "Breaking into the system",
+      "Counting everything — doors, users, files — and writing it down",
+      "Deleting the logs",
+    ],
+    answer: 1,
+  },
+  {
+    q: "How many numbered 'doors' (ports) can a computer have?",
+    options: ["1,000", "10,000", "65,535"],
+    answer: 2,
+  },
+  {
+    q: "Password spraying is best described as…",
+    options: [
+      "Trying hundreds of passwords on one account",
+      "Trying the SAME simple password once on everyone's account",
+      "Guessing passwords from leaked breach lists",
+    ],
+    answer: 1,
+  },
+  {
+    q: "Searching %.company.com on crt.sh reveals…",
+    options: [
+      "The company's email addresses",
+      "Every subdomain that ever got an SSL certificate",
+      "The company's employees",
+    ],
+    answer: 1,
+  },
+  {
+    q: "Wappalyzer is like…",
+    options: [
+      "A port scanner",
+      "Reading the ingredients label of a website",
+      "A password cracker",
+    ],
+    answer: 1,
+  },
+  {
+    q: "A DNS 'zone transfer' is…",
+    options: [
+      "Moving a website to a new host",
+      "Asking the internet's phone book for the company's ENTIRE address list",
+      "Encrypting DNS traffic",
+    ],
+    answer: 1,
+  },
+];
 
 const phases = [
   {
@@ -888,6 +952,17 @@ site:tesla.com filetype:docx`} />
                 countries, no matter how curious or skilled you are.
               </p>
             </Callout>
+          </section>
+
+          {/* ============ QUIZ ============ */}
+          <section className="mb-24">
+            <SectionHeading
+              id="quiz"
+              eyebrow="Test yourself"
+              title="Part 4 Quiz"
+              subtitle="8 questions covering the 5 phases, quiet vs loud spying, and the detective toolkit."
+            />
+            <Quiz questions={quizQuestions} />
           </section>
         </main>
       </div>

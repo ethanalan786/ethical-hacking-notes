@@ -18,6 +18,14 @@ const parts = [
       "Knocking on every door — TCP vs UDP, the 3-way handshake, building Nmap commands, staging scans, the pentester toolbox, rules of thumb, and a quiz.",
     status: "Available",
   },
+  {
+    href: "/part-6",
+    number: "Part 6",
+    title: "Enumeration & Pentest Walkthrough",
+    description:
+      "The full pentest order — discovering hosts with netdiscover, scanning with nmap and Nessus, web checks with curl/nikto/dirbuster, SSL grading, exploit lookups, SMB enumeration, and the Kioptrix + Hack The Box walkthroughs.",
+    status: "Available",
+  },
 ];
 
 export default function Home() {
