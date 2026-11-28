@@ -22,7 +22,7 @@ export default function CodeBlock({
   }
 
   return (
-    <div className="my-4 overflow-hidden rounded-xl border border-border bg-[#0a0d14] shadow-glow">
+    <div className="my-4 overflow-hidden rounded-xl border border-border bg-[#101010] shadow-glow">
       <div className="flex items-center justify-between border-b border-border bg-panel2 px-4 py-2">
         <div className="flex items-center gap-1.5">
           <span className="h-2.5 w-2.5 rounded-full bg-danger/70" />

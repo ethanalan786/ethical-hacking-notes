@@ -9,16 +9,16 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        bg: "#0b0e14",
-        panel: "#11151f",
-        panel2: "#161b27",
-        border: "#232a3a",
-        accent: "#22d3ee",
-        accent2: "#a78bfa",
+        bg: "#151515",
+        panel: "#1d1d1d",
+        panel2: "#262626",
+        border: "#333333",
+        accent: "#60a5fa",
+        accent2: "#93c5fd",
         warn: "#f59e0b",
         danger: "#f43f5e",
         ok: "#34d399",
-        muted: "#8b93a7",
+        muted: "#a3a3a3",
         // Part 5 (scan notes) theme
         sea: "#0e2a3a",
         foam: "#f2fbf9",
@@ -62,7 +62,7 @@ const config: Config = {
         bob: "bob 2.2s ease-in-out infinite",
       },
       boxShadow: {
-        glow: "0 0 0 1px rgba(34,211,238,0.15), 0 8px 30px rgba(34,211,238,0.08)",
+        glow: "0 0 0 1px rgba(96,165,250,0.15), 0 8px 30px rgba(96,165,250,0.08)",
       },
       backgroundImage: {
         grid:

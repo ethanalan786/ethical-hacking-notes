@@ -180,7 +180,7 @@ const tools: Tool[] = [
 function Cmd({ cmd, what }: Command) {
   return (
     <div className="mt-3">
-      <pre className="overflow-x-auto rounded-xl bg-[#0a0d14] p-3 font-mono text-[12px] leading-relaxed text-sun">
+      <pre className="overflow-x-auto rounded-xl bg-[#101010] p-3 font-mono text-[12px] leading-relaxed text-sun">
         {cmd}
       </pre>
       <p className="mt-1.5 text-sm text-slate-300">{what}</p>

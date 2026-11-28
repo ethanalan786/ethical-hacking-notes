@@ -62,17 +62,17 @@ function Castle({ x, y }: { x: number; y: number }) {
   return (
     <g>
       {/* body */}
-      <rect x={x - 48} y={y - 95} width={96} height={95} rx={4} fill="#1c2333" stroke="#3a4560" strokeWidth="2" />
+      <rect x={x - 48} y={y - 95} width={96} height={95} rx={4} fill="#2a2a2a" stroke="#4a4a4a" strokeWidth="2" />
       {/* battlements */}
       {[0, 1, 2, 3].map((i) => (
-        <rect key={i} x={x - 48 + i * 24} y={y - 110} width={14} height={15} fill="#1c2333" stroke="#3a4560" strokeWidth="2" />
+        <rect key={i} x={x - 48 + i * 24} y={y - 110} width={14} height={15} fill="#2a2a2a" stroke="#4a4a4a" strokeWidth="2" />
       ))}
       {/* door */}
-      <rect x={x - 12} y={y - 42} width={24} height={42} rx={10} fill="#0d1117" stroke="#3a4560" strokeWidth="2" />
+      <rect x={x - 12} y={y - 42} width={24} height={42} rx={10} fill="#141414" stroke="#4a4a4a" strokeWidth="2" />
       {/* windows */}
-      <rect x={x - 34} y={y - 78} width={12} height={14} rx={2} fill="#22d3ee" opacity="0.5" />
-      <rect x={x + 22} y={y - 78} width={12} height={14} rx={2} fill="#22d3ee" opacity="0.5" />
-      <text x={x} y={y + 22} textAnchor="middle" fontSize="12" fill="#8b93a7" fontWeight="600">
+      <rect x={x - 34} y={y - 78} width={12} height={14} rx={2} fill="#60a5fa" opacity="0.5" />
+      <rect x={x + 22} y={y - 78} width={12} height={14} rx={2} fill="#60a5fa" opacity="0.5" />
+      <text x={x} y={y + 22} textAnchor="middle" fontSize="12" fill="#a3a3a3" fontWeight="600">
         THE COMPANY
       </text>
     </g>
@@ -82,14 +82,14 @@ function Castle({ x, y }: { x: number; y: number }) {
 function Hacker({ x, y }: { x: number; y: number }) {
   return (
     <g>
-      <circle cx={x} cy={y - 18} r={11} fill="#22d3ee" opacity="0.9" />
-      <rect x={x - 13} y={y - 7} width={26} height={34} rx={8} fill="#22d3ee" opacity="0.25" stroke="#22d3ee" strokeWidth="2" />
+      <circle cx={x} cy={y - 18} r={11} fill="#60a5fa" opacity="0.9" />
+      <rect x={x - 13} y={y - 7} width={26} height={34} rx={8} fill="#60a5fa" opacity="0.25" stroke="#60a5fa" strokeWidth="2" />
       {/* hood peak */}
-      <path d={`M ${x - 13} ${y - 10} L ${x} ${y - 26} L ${x + 13} ${y - 10}`} fill="none" stroke="#22d3ee" strokeWidth="2" />
-      <text x={x} y={y + 42} textAnchor="middle" fontSize="12" fill="#22d3ee" fontWeight="700">
+      <path d={`M ${x - 13} ${y - 10} L ${x} ${y - 26} L ${x + 13} ${y - 10}`} fill="none" stroke="#60a5fa" strokeWidth="2" />
+      <text x={x} y={y + 42} textAnchor="middle" fontSize="12" fill="#60a5fa" fontWeight="700">
         TESTER
       </text>
-      <text x={x} y={y + 58} textAnchor="middle" fontSize="10" fill="#8b93a7">
+      <text x={x} y={y + 58} textAnchor="middle" fontSize="10" fill="#a3a3a3">
         (the good hacker)
       </text>
     </g>
@@ -99,8 +99,8 @@ function Hacker({ x, y }: { x: number; y: number }) {
 function ClueBox({ x, y, label }: { x: number; y: number; label: string }) {
   return (
     <g>
-      <rect x={x - 52} y={y - 17} width={104} height={34} rx={8} fill="#161b27" stroke="#a78bfa" strokeWidth="1.5" />
-      <text x={x} y={y + 4} textAnchor="middle" fontSize="11" fill="#c7cdea" fontWeight="600">
+      <rect x={x - 52} y={y - 17} width={104} height={34} rx={8} fill="#262626" stroke="#93c5fd" strokeWidth="1.5" />
+      <text x={x} y={y + 4} textAnchor="middle" fontSize="11" fill="#dbe7ff" fontWeight="600">
         {label}
       </text>
     </g>
@@ -121,7 +121,7 @@ export function PassiveVsActiveScene() {
   const castleY = 175;
 
   return (
-    <div className="overflow-x-auto rounded-2xl border border-border bg-[#0a0d14] p-3">
+    <div className="overflow-x-auto rounded-2xl border border-border bg-[#101010] p-3">
       <svg
         viewBox="0 0 740 330"
         className="mx-auto block h-auto w-full min-w-[620px]"
@@ -143,11 +143,11 @@ export function PassiveVsActiveScene() {
 
         {/* passive dots: tester <-> clue boxes */}
         <PingPongDot path="M 95 118 Q 160 55 200 66" dur="4s" color="#34d399" delay={0} />
-        <PingPongDot path="M 95 118 Q 240 45 340 66" dur="5s" color="#a78bfa" delay={1.2} />
-        <PingPongDot path="M 95 118 Q 320 40 480 66" dur="6s" color="#22d3ee" delay={2.4} />
+        <PingPongDot path="M 95 118 Q 240 45 340 66" dur="5s" color="#93c5fd" delay={1.2} />
+        <PingPongDot path="M 95 118 Q 320 40 480 66" dur="6s" color="#60a5fa" delay={2.4} />
         {/* info dots flowing back to tester */}
         <PingPongDot path="M 200 66 Q 160 55 95 118" dur="4.6s" color="#34d399" r={3} delay={0.8} />
-        <PingPongDot path="M 480 66 Q 320 40 95 118" dur="6.6s" color="#22d3ee" r={3} delay={1.6} />
+        <PingPongDot path="M 480 66 Q 320 40 95 118" dur="6.6s" color="#60a5fa" r={3} delay={1.6} />
 
         {/* passive lane caption near castle: nothing touches it */}
         <text x={660} y={45} textAnchor="middle" fontSize="11" fill="#34d399">
@@ -200,7 +200,7 @@ export function HeistJourneyScene() {
     "M 40 92 C 110 30 170 30 235 78 C 300 126 340 126 400 74 C 460 22 520 22 580 74 C 630 116 660 80 700 60";
 
   return (
-    <div className="overflow-x-auto rounded-2xl border border-border bg-[#0a0d14] p-3">
+    <div className="overflow-x-auto rounded-2xl border border-border bg-[#101010] p-3">
       <svg
         viewBox="0 0 740 160"
         className="mx-auto block h-auto w-full min-w-[620px]"
@@ -208,28 +208,28 @@ export function HeistJourneyScene() {
         aria-label="Animated path showing the five phases of hacking as a journey"
       >
         {/* winding path */}
-        <path d={path} fill="none" stroke="#2c3650" strokeWidth="3" strokeLinecap="round" strokeDasharray="2 10" />
+        <path d={path} fill="none" stroke="#444444" strokeWidth="3" strokeLinecap="round" strokeDasharray="2 10" />
 
         {/* moving dot = the tester's progress */}
         <g>
-          <circle r={9} fill="#22d3ee" opacity="0.25">
+          <circle r={9} fill="#60a5fa" opacity="0.25">
             <animateMotion dur="14s" repeatCount="indefinite" path={path} />
           </circle>
-          <circle r={5} fill="#22d3ee">
+          <circle r={5} fill="#60a5fa">
             <animateMotion dur="14s" repeatCount="indefinite" path={path} />
           </circle>
         </g>
 
         {journeyStops.map((s) => (
           <g key={s.n}>
-            <circle cx={s.x} cy={s.y} r={17} fill="#11151f" stroke="#22d3ee" strokeWidth="2" />
-            <text x={s.x} y={s.y + 5} textAnchor="middle" fontSize="14" fontWeight="800" fill="#22d3ee">
+            <circle cx={s.x} cy={s.y} r={17} fill="#1d1d1d" stroke="#60a5fa" strokeWidth="2" />
+            <text x={s.x} y={s.y + 5} textAnchor="middle" fontSize="14" fontWeight="800" fill="#60a5fa">
               {s.n}
             </text>
-            <text x={s.x} y={s.y - 26} textAnchor="middle" fontSize="12" fontWeight="700" fill="#e6e9f2">
+            <text x={s.x} y={s.y - 26} textAnchor="middle" fontSize="12" fontWeight="700" fill="#f2f2f2">
               {s.label}
             </text>
-            <text x={s.x} y={s.y + 36} textAnchor="middle" fontSize="10" fill="#8b93a7">
+            <text x={s.x} y={s.y + 36} textAnchor="middle" fontSize="10" fill="#a3a3a3">
               {s.sub}
             </text>
           </g>

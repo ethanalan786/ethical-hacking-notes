@@ -79,7 +79,7 @@ const phases = [
     tagline: "Gathering clues before you ever knock on the door.",
     story:
       "Before robbing a museum, a good guy checks the map, asks around town, and looks at photos — all without ever stepping inside.",
-    accent: "#22d3ee",
+    accent: "#93c5fd",
     points: [
       "Two ways to spy: the quiet way (just looking at public stuff — nobody knows) and the loud way (touching the company's computers — they can see you).",
       "The quiet way uses stuff everyone can see anyway: Google, LinkedIn, old photos, satellite pictures.",
@@ -92,7 +92,7 @@ const phases = [
     tagline: "The most important step — count everything.",
     story:
       "Checking a castle means trying every door, every window, and writing down which ones are unlocked.",
-    accent: "#a78bfa",
+    accent: "#60a5fa",
     points: [
       "Tools like Nmap knock on every 'door' (port) of the target and write down what's open.",
       "Enumeration = making a full list of everything: doors, users, files, versions. The more you count, the more chances you find.",
@@ -105,7 +105,7 @@ const phases = [
     tagline: "Using what you found to actually get inside.",
     story:
       "You found an unlocked window in step 2 — now you climb through it.",
-    accent: "#34d399",
+    accent: "#3b82f6",
     points: [
       "Use a weakness (a vulnerability), a mistake someone made (a misconfiguration), or a trick on a person (social engineering) to get in.",
       "This step only works because steps 1 and 2 told you where the weak spots are.",
@@ -116,7 +116,7 @@ const phases = [
     tagline: "Don't get kicked out when they reboot or log you off.",
     story:
       "You snuck into the castle — now leave secret passages so even if the guards change shifts, you still have a way in.",
-    accent: "#f59e0b",
+    accent: "#bfdbfe",
     points: [
       "Set up a hidden 'back door' (persistence) so a restart doesn't end the visit.",
       "Keep more than one way in, so losing one connection doesn't mean losing the whole castle.",
@@ -128,7 +128,7 @@ const phases = [
     tagline: "Clean up so nobody knows you were ever there.",
     story:
       "Wipe your fingerprints off the doorknob and erase the security-camera footage.",
-    accent: "#f43f5e",
+    accent: "#f2f2f2",
     points: [
       "Delete the 'who did what' diary (logs) so the company can't trace you.",
       "Some tools clean up by themselves — they open a secret tunnel, use it, then close it and wipe the handle.",
