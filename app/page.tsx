@@ -26,6 +26,14 @@ const parts = [
       "The full pentest order — discovering hosts with netdiscover, scanning with nmap and Nessus, web checks with curl/nikto/dirbuster, SSL grading, exploit lookups, SMB enumeration, and the Kioptrix + Hack The Box walkthroughs.",
     status: "Available",
   },
+  {
+    href: "/part-7",
+    number: "Part 7",
+    title: "Shells, Payloads & Exploitation",
+    description:
+      "Reverse vs bind shells, staged vs non-staged payloads, live Metasploit exploits (openfuck, Samba trans2open), a full HTB Lame walkthrough, and credential stuffing + password spraying when nothing else works.",
+    status: "Available",
+  },
 ];
 
 export default function Home() {
