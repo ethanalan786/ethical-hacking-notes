@@ -4,13 +4,11 @@ import { useState, type ReactNode } from "react";
 
 export default function VideoSection({
   id,
-  time,
   title,
   children,
   defaultOpen = true,
 }: {
   id: string;
-  time: string;
   title: string;
   children: ReactNode;
   defaultOpen?: boolean;
@@ -26,9 +24,6 @@ export default function VideoSection({
           aria-expanded={open}
           className="flex w-full items-center gap-3 px-5 py-4 text-left"
         >
-          <span className="shrink-0 rounded-full border border-accent/30 bg-accent/10 px-2.5 py-0.5 font-mono text-[11px] font-semibold text-accent">
-            {time}
-          </span>
           <span className="min-w-0 flex-1 text-base font-bold text-white">
             {title}
           </span>
