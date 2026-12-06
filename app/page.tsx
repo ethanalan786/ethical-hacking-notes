@@ -34,6 +34,14 @@ const parts = [
       "Reverse vs bind shells, staged vs non-staged payloads, live Metasploit exploits (openfuck, Samba trans2open), a full HTB Lame walkthrough, and credential stuffing + password spraying when nothing else works.",
     status: "Available",
   },
+  {
+    href: "/part-8",
+    number: "Part 8",
+    title: "Active Directory Lab & LLMNR Poisoning",
+    description:
+      "Build a three-VM AD lab (Server 2016 DC, Windows 10 client, Kali attacker), set up domain users and SMB shares, and capture NTLMv2 hashes via LLMR/NBTNS poisoning with Responder.",
+    status: "Available",
+  },
 ];
 
 export default function Home() {
