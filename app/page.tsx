@@ -42,6 +42,14 @@ const parts = [
       "Build a three-VM AD lab (Server 2016 DC, Windows 10 client, Kali attacker), set up domain users and SMB shares, and capture NTLMv2 hashes via LLMR/NBTNS poisoning with Responder.",
     status: "Available",
   },
+  {
+    href: "/part-9",
+    number: "Part 9",
+    title: "AD Exploitation & NTLM Relay",
+    description:
+      "Leverage cracked credentials to gain domain admin via PSExec, CrackMapExec, token impersonation, process migration, pass-the-hash, and NTLM relay attacks.",
+    status: "Available",
+  },
 ];
 
 export default function Home() {
