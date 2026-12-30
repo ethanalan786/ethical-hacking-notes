@@ -50,6 +50,14 @@ const parts = [
       "Leverage cracked credentials to gain domain admin via PSExec, CrackMapExec, token impersonation, process migration, pass-the-hash, and NTLM relay attacks.",
     status: "Available",
   },
+  {
+    href: "/part-10",
+    number: "Part 10",
+    title: "AD Exploitation Part 3",
+    description:
+      "Exploit MS17-010 (EternalBlue), perform Kerberoasting to crack service tickets, and extract GPP/C passwords from Group Policy Preferences on HackTheBox machines Blue and Active.",
+    status: "Available",
+  },
 ];
 
 export default function Home() {
